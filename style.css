@@ -23,6 +23,10 @@ h3.spaced { margin-top: .9rem; }
   display: grid; gap: .7rem; padding: .7rem; min-height: 0;
   grid-template-columns: minmax(0, 11fr) minmax(0, 9fr);
 }
+.credit {
+  text-align: right; padding: 0 .9rem .25rem; font-size: .66rem; line-height: 1.2;
+  color: var(--muted); letter-spacing: .02em; user-select: none;
+}
 .left, .right { display: flex; flex-direction: column; gap: .7rem; min-height: 0; min-width: 0; }
 .card { background: var(--card); border-radius: 14px; padding: .6rem .8rem; box-shadow: var(--shadow); }
 .card-head { display: flex; justify-content: space-between; align-items: center; gap: .6rem; margin-bottom: .35rem; }
